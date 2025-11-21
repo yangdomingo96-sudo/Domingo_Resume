@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Jhulia Fuenzalida Domingo — Resume</title>
+<style>
+  /* Page / print sizing */
+  @page { size: A4; margin: 20mm; }
+  html,body { height: 100%; margin: 0; padding: 0; }
+  body {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 14px;
+    color: #111;
+    line-height: 1.35;
+    -webkit-print-color-adjust: exact;
+    padding: 30px;
+    box-sizing: border-box;
+  }
+
+  /* Overall container to keep in one page */
+  .resume {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .name-block {
+    flex: 1 1 auto;
+  }
+  h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: -0.5px;
+  }
+  .meta {
+    margin-top: 8px;
+    font-size: 15px;
+  }
+  .meta div { margin: 3px 0; }
+
+  .photo {
+    width: 120px;
+    height: 140px;
+    flex: 0 0 120px;
+    border-radius: 2px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+  }
+  .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  hr.section-sep {
+    border: none;
+    border-top: 3px solid #000;
+    margin: 16px 0;
+  }
+
+  section { margin-bottom: 14px; }
+
+  .objective {
+    text-align: justify;
+    padding-right: 6px;
+  }
+
+  h3.section-title {
+    margin: 18px 0 8px 0;
+    font-size: 16px;
+    font-weight: 700;
+    border-top: 1px solid #111;
+    padding-top: 8px;
+  }
+
+  /* Simple two-column line for education */
+  .education {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+  }
+
+  /* Work Experience table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 14px;
+  }
+  table th, table td {
+    border: 1px solid #333;
+    padding: 8px;
+    vertical-align: top;
+    word-wrap: break-word;
+  }
+  table th {
+    background: #f6f6f6;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  /* Seminars grid (4 columns) */
+  .seminars {
+    margin-top: 8px;
+  }
+  .seminars .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 0;
+  }
+  .seminars .cell {
+    border: 1px solid #333;
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  /* Honors table */
+  .honors-table th, .honors-table td { text-align: left; }
+
+  /* Skills & languages */
+  ul.skills { margin: 8px 0 0 18px; }
+  ul.skills li { margin: 6px 0; }
+
+  /* Signature */
+  .signature {
+    margin-top: 34px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+  }
+  .signature .line {
+    width: 220px;
+    border-top: 1px solid #444;
+    height: 1px;
+  }
+  .signature .name {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 6px;
+  }
+
+  /* Keep printable on one page: reduce margins a bit if printing */
+  @media print {
+    body { padding: 10px; font-size: 13px; }
+  }
+
+  /* Prevent tables from overflowing */
+  .table-wrap { overflow: hidden; }
+</style>
+</head>
+<body>
+  <div class="resume">
+    <header>
+      <div class="name-block">
+        <h1>Jhulia Fuenzalida Domingo</h1>
+        <div class="meta">
+          <div>Age: <strong>20</strong></div>
+          <div>Major: <strong>BS Psychology</strong></div>
+          <div>Email: <strong><a href="mailto:yangdomingo96@gmail.com">yangdomingo96@gmail.com</a></strong></div>
+        </div>
+      </div>
+
+    </header>
+
+    <hr class="section-sep" />
+
+    <section class="objective">
+      <h3 class="section-title">Objective</h3>
+      <p>
+        Dedicated social person with acquired in-depth knowledge as one of my strongest qualities. A highly motivated person who is always eager to go above and beyond to complete the task at hand. Seeking career advancement and challenging opportunities in the psychology field where I can enhance my skills.
+      </p>
+    </section>
+
+    <section class="education">
+      <div><strong>Highest Educational Attainment</strong></div>
+      <div style="text right:present">
+<div>La Concepcion College</div><div>2023 - Present</div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Work Experience</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:12%;">Year</th>
+              <th style="width:38%;">Company</th>
+              <th style="width:25%;">Position</th>
+              <th style="width:25%;">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2024</td>
+              <td>ZUS Coffee Philippines</td>
+              <td>Part-Time Barista</td>
+              <td>Customer Service, Beverages Preparation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="seminars">
+      <h3 class="section-title">Seminars &amp; Workshops</h3>
+
+      <div class="row" aria-hidden="true" style="font-weight:700; background:#f6f6f6;">
+        <div class="cell">Title</div>
+        <div class="cell">Organization</div>
+        <div class="cell">Place</div>
+        <div class="cell">Date</div>
+      </div>
+
+      <div class="row" style="margin-top:0;">
+        <div class="cell">
+          Letting Go: A Journey Through Emotional Healing
+          <br /><br />
+          National Mental Health Week: Make Mental Health and Well-being for all Global Priority
+        </div>
+        <div class="cell">
+          LCC Psychology Society
+          <br /><br />
+          SEAITT
+        </div>
+        <div class="cell">
+          LCC Grandstand
+          <br /><br />
+          SM Cinema Fairview
+        </div>
+        <div class="cell">
+          October 18, 2024
+          <br /><br />
+          October 18, 2022
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Honors/Awards</h3>
+      <div class="table-wrap">
+        <table class="honors-table">
+          <thead>
+            <tr>
+              <th style="width:45%;">Award Received</th>
+              <th style="width:35%;">Institution</th>
+              <th style="width:20%;">Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>With high honor</td>
+              <td>South East Asia - Institute of Trade and Technology</td>
+              <td>2023</td>
+            </tr>
+            <tr>
+              <td>With honor</td>
+              <td>Camarin High School</td>
+              <td>2020</td>
+            </tr>
+            <tr>
+              <td>Leadership Award</td>
+              <td>Camarin High School</td>
+              <td>2019</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="section-title">Skills</h3>
+      <ul class="skills">
+        <li>Linguistic and Interpersonal</li>
+        <li>Leadership</li>
+        <li>Problem Solving</li>
+        <li>Innovative</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3 class="section-title">Language Proficiency</h3>
+      <ul class="skills">
+        <li>English</li>
+        <li>Filipino</li>
+      </ul>
+    </section>
+
+    <p style="margin-top:24px; font-size:13px; text-align:left;">
+      I hereby acknowledge that the writing above is true with my best knowledge.
+    </p>
+
+    <div class="signature">
+      <div style="flex:1"></div>
+      <div>
+        <div class="line" aria-hidden="true"></div>
+        <div class="name">Jhulia F. Domingo</div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
